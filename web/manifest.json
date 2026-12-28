@@ -1,0 +1,35 @@
+{
+    "name": "Moved Yet",
+    "short_name": "Moved Yet",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1B3FD6",
+    "theme_color": "#1B3FD6",
+    "description": "Paste your pubspec.yaml to see which Flutter packages have moved to material_ui and cupertino_ui.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

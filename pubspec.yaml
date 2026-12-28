@@ -1,0 +1,26 @@
+name: material_ready
+description: "Checks which Flutter packages have moved to material_ui and cupertino_ui."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^9.0.0
+  http: ^1.7.0
+  material_ui: ^1.14.0
+  pub_semver: ^2.2.1
+  url_launcher: ^6.3.3
+  web: ^1.1.2
+  yaml: ^3.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
